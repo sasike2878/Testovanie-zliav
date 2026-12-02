@@ -40,14 +40,6 @@ Výsledok kontroly sa zobrazí v oznamovacom okne.
 
 `((Pôvodná cena - Zľavnená cena) / Pôvodná cena) × 100`
 
-## Spustenie nástroja
-
-1. V prehliadači vytvor novú záložku s názvom Kontrola zliav.
-2. Do URL vlož JavaScript kód zo súboru `bookmarklet-URL.txt`.
-3. Otvor internetový obchod a označ potrebné údaje o produkte.
-4. Klikni na vytvorenú záložku.
-5. Zobrazí sa výsledok kontroly.
-
 ## Typy testovania
 
 - **Black-box** – kontrola údajov bez prístupu k zdrojovému kódu e-shopu.
